@@ -11,3 +11,7 @@
 - [Domain 5: Security Program Management and Oversight](./domain5-security-program-management.md)
 
 
+
+## Capstone-style project documentation
+
+See the [capstone dossier](docs/capstone/README.md) for the project question, evidence, requirements, architecture diagram, ethical and sustainability considerations, illustrative code, evaluation plan and reflection. This is a documentation framework; it does not imply course approval or validated deployment.
